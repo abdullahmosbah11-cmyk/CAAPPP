@@ -1,4 +1,4 @@
-# VeriMath 🧮✅
+# VeriMath 
 
 **A Lean-Verified AI Math Tutor for Reliable Educational Assistance**
 
@@ -11,9 +11,9 @@ VeriMath is an AI-powered math tutoring system that uses **Lean 4** as an indepe
 ```
 Student types problem → LLM solves it → LLM formalizes into Lean 4 template
 → Rule-based judge checks faithfulness → Lean 4 verifies the statement
-→ ✅ Verified: student sees answer + intuitive explanation
-→ ❌ Rejected: student sees "this answer could not be verified"
-→ 🚫 Unsupported: "this problem type is outside the verified domain"
+→  Verified: student sees answer + intuitive explanation
+→  Rejected: student sees "this answer could not be verified"
+→  Unsupported: "this problem type is outside the verified domain"
 ```
 
 ## Hardware
